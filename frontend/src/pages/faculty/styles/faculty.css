@@ -1,0 +1,69 @@
+/* ================= Faculty Assignments Page ================= */
+
+/* Vertical stacked form */
+.form-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+.form-col input,
+.form-col textarea {
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  resize: vertical;
+}
+
+/* Add button */
+.add-btn {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.add-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Table styling (reuse students-table style) */
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.students-table th,
+.students-table td {
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  text-align: left;
+}
+
+.students-table th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+}
+
+/* Submit button */
+.add-btn.submit-btn {
+  margin-top: 20px;
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.add-btn.submit-btn:hover {
+  background-color: #1d4ed8;
+}

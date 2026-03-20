@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  position: relative;
+  background: #f1f5f9;
+}
+
+/* Left thin blue strip */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;   /* thinner */
+  height: 100vh;
+  background: linear-gradient(180deg, #0f172a, #0f172a);
+  z-index: 999;
+}
+
+/* Right thin blue strip */
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 8px;   /* same size */
+  height: 100vh;
+  background: linear-gradient(180deg, #0f172a, #0f172a);
+  z-index: 999;
+}
+

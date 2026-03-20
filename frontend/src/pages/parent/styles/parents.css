@@ -1,0 +1,623 @@
+/* styles/parents.css */
+
+.parent-dashboard {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.parent-dashboard h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.parent-dashboard .info-section {
+  margin-top: 20px;
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.parent-dashboard p {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.parent-dashboard b {
+  color: #444;
+}
+
+/* styles/parents.css */
+
+/* Parent Profile */
+.parent-profile {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.parent-profile h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.parent-profile table {
+  margin-top: 20px;
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.parent-profile td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.parent-profile tr:last-child td {
+  border-bottom: none;
+}
+
+.parent-profile b {
+  color: #444;
+}
+/* styles/parents.css */
+
+/* Parent Children */
+.parent-children {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.parent-children h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.parent-children table {
+  margin-top: 20px;
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.parent-children th,
+.parent-children td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.parent-children th {
+  background-color: #f0f0f0;
+  font-weight: bold;
+  color: #444;
+}
+
+.parent-children tr:last-child td {
+  border-bottom: none;
+}
+
+.parent-children p {
+  font-size: 16px;
+  color: #666;
+}
+/* styles/parents.css */
+
+/* Parent Attendance */
+.parent-attendance {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.parent-attendance h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.parent-attendance table {
+  margin-top: 20px;
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.parent-attendance th,
+.parent-attendance td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.parent-attendance th {
+  background-color: #f0f0f0;
+  font-weight: bold;
+  color: #444;
+}
+
+.parent-attendance tr:last-child td {
+  border-bottom: none;
+}
+
+.parent-attendance p {
+  font-size: 16px;
+  color: #666;
+}
+.parent-notices {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.parent-notices h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.parent-notices p {
+  text-align: center;
+  color: #666;
+  font-size: 1rem;
+}
+
+.parent-notices table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.parent-notices th,
+.parent-notices td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.parent-notices th {
+  background-color: #0078d7;
+  color: #fff;
+  font-weight: 600;
+}
+
+.parent-notices tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.parent-notices tr:hover {
+  background-color: #e6f2ff;
+  transition: background-color 0.3s ease;
+}
+
+@media (max-width: 600px) {
+  .parent-notices table,
+  .parent-notices thead,
+  .parent-notices tbody,
+  .parent-notices th,
+  .parent-notices td,
+  .parent-notices tr {
+    display: block;
+    width: 100%;
+  }
+
+  .parent-notices tr {
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0.5rem;
+    background: #fff;
+  }
+
+  .parent-notices td {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    border: none;
+  }
+
+  .parent-notices td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    color: #333;
+  }
+
+  .parent-notices th {
+    display: none;
+  }
+}
+/* Shared styles for both notices and results */
+.parent-notices,
+.parent-results {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.parent-notices h1,
+.parent-results h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.parent-notices p,
+.parent-results p {
+  text-align: center;
+  color: #666;
+  font-size: 1rem;
+}
+
+.parent-notices table,
+.parent-results table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.parent-notices th,
+.parent-results th,
+.parent-notices td,
+.parent-results td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.parent-notices th,
+.parent-results th {
+  background-color: #0078d7;
+  color: #fff;
+  font-weight: 600;
+}
+
+.parent-notices tr:nth-child(even),
+.parent-results tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.parent-notices tr:hover,
+.parent-results tr:hover {
+  background-color: #e6f2ff;
+  transition: background-color 0.3s ease;
+}
+
+/* Responsive mobile view */
+@media (max-width: 600px) {
+  .parent-notices table,
+  .parent-results table,
+  .parent-notices thead,
+  .parent-results thead,
+  .parent-notices tbody,
+  .parent-results tbody,
+  .parent-notices th,
+  .parent-results th,
+  .parent-notices td,
+  .parent-results td,
+  .parent-notices tr,
+  .parent-results tr {
+    display: block;
+    width: 100%;
+  }
+
+  .parent-notices tr,
+  .parent-results tr {
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0.5rem;
+    background: #fff;
+  }
+
+  .parent-notices td,
+  .parent-results td {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    border: none;
+  }
+
+  .parent-notices td::before,
+  .parent-results td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    color: #333;
+  }
+
+  .parent-notices th,
+  .parent-results th {
+    display: none;
+  }
+}
+/* Shared styles for notices, results, and assignments */
+.parent-notices,
+.parent-results,
+.parent-assignments {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.parent-notices h1,
+.parent-results h1,
+.parent-assignments h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.parent-notices p,
+.parent-results p,
+.parent-assignments p {
+  text-align: center;
+  color: #666;
+  font-size: 1rem;
+}
+
+.parent-notices table,
+.parent-results table,
+.parent-assignments table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.parent-notices th,
+.parent-results th,
+.parent-assignments th,
+.parent-notices td,
+.parent-results td,
+.parent-assignments td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.parent-notices th,
+.parent-results th,
+.parent-assignments th {
+  background-color: #0078d7;
+  color: #fff;
+  font-weight: 600;
+}
+
+.parent-notices tr:nth-child(even),
+.parent-results tr:nth-child(even),
+.parent-assignments tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.parent-notices tr:hover,
+.parent-results tr:hover,
+.parent-assignments tr:hover {
+  background-color: #e6f2ff;
+  transition: background-color 0.3s ease;
+}
+
+/* Responsive mobile view */
+@media (max-width: 600px) {
+  .parent-notices table,
+  .parent-results table,
+  .parent-assignments table,
+  .parent-notices thead,
+  .parent-results thead,
+  .parent-assignments thead,
+  .parent-notices tbody,
+  .parent-results tbody,
+  .parent-assignments tbody,
+  .parent-notices th,
+  .parent-results th,
+  .parent-assignments th,
+  .parent-notices td,
+  .parent-results td,
+  .parent-assignments td,
+  .parent-notices tr,
+  .parent-results tr,
+  .parent-assignments tr {
+    display: block;
+    width: 100%;
+  }
+
+  .parent-notices tr,
+  .parent-results tr,
+  .parent-assignments tr {
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0.5rem;
+    background: #fff;
+  }
+
+  .parent-notices td,
+  .parent-results td,
+  .parent-assignments td {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    border: none;
+  }
+
+  .parent-notices td::before,
+  .parent-results td::before,
+  .parent-assignments td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    color: #333;
+  }
+
+  .parent-notices th,
+  .parent-results th,
+  .parent-assignments th {
+    display: none;
+  }
+}
+/* Shared styles for notices, results, assignments, and fees */
+.parent-notices,
+.parent-results,
+.parent-assignments,
+.parent-fees {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.parent-notices h1,
+.parent-results h1,
+.parent-assignments h1,
+.parent-fees h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.parent-notices p,
+.parent-results p,
+.parent-assignments p,
+.parent-fees p {
+  text-align: center;
+  color: #666;
+  font-size: 1rem;
+}
+
+.parent-notices table,
+.parent-results table,
+.parent-assignments table,
+.parent-fees table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.parent-notices th,
+.parent-results th,
+.parent-assignments th,
+.parent-fees th,
+.parent-notices td,
+.parent-results td,
+.parent-assignments td,
+.parent-fees td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.parent-notices th,
+.parent-results th,
+.parent-assignments th,
+.parent-fees th {
+  background-color: #0078d7;
+  color: #fff;
+  font-weight: 600;
+}
+
+.parent-notices tr:nth-child(even),
+.parent-results tr:nth-child(even),
+.parent-assignments tr:nth-child(even),
+.parent-fees tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.parent-notices tr:hover,
+.parent-results tr:hover,
+.parent-assignments tr:hover,
+.parent-fees tr:hover {
+  background-color: #e6f2ff;
+  transition: background-color 0.3s ease;
+}
+
+/* Responsive mobile view */
+@media (max-width: 600px) {
+  .parent-notices table,
+  .parent-results table,
+  .parent-assignments table,
+  .parent-fees table,
+  .parent-notices thead,
+  .parent-results thead,
+  .parent-assignments thead,
+  .parent-fees thead,
+  .parent-notices tbody,
+  .parent-results tbody,
+  .parent-assignments tbody,
+  .parent-fees tbody,
+  .parent-notices th,
+  .parent-results th,
+  .parent-assignments th,
+  .parent-fees th,
+  .parent-notices td,
+  .parent-results td,
+  .parent-assignments td,
+  .parent-fees td,
+  .parent-notices tr,
+  .parent-results tr,
+  .parent-assignments tr,
+  .parent-fees tr {
+    display: block;
+    width: 100%;
+  }
+
+  .parent-notices tr,
+  .parent-results tr,
+  .parent-assignments tr,
+  .parent-fees tr {
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0.5rem;
+    background: #fff;
+  }
+
+  .parent-notices td,
+  .parent-results td,
+  .parent-assignments td,
+  .parent-fees td {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    border: none;
+  }
+
+  .parent-notices td::before,
+  .parent-results td::before,
+  .parent-assignments td::before,
+  .parent-fees td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    color: #333;
+  }
+
+  .parent-notices th,
+  .parent-results th,
+  .parent-assignments th,
+  .parent-fees th {
+    display: none;
+  }
+}

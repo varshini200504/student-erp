@@ -1,0 +1,353 @@
+/* ================= Student Dashboard Page ================= */
+
+.dashboard-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f2937;
+}
+
+.dashboard-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+  color: rgb(15, 23, 42)
+}
+
+.dashboard-section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #374151;
+}
+
+.list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-item {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.list-item:hover {
+  background-color: #f1f5f9;
+}
+
+.loading-text {
+  text-align: center;
+  font-size: 16px;
+  color: #6b7280;
+}
+
+/* ================= Student Attendance Page ================= */
+
+.attendance-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f2937;
+}
+
+.attendance-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #1f2937;
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.attendance-table th,
+.attendance-table td {
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  text-align: left;
+}
+
+.attendance-table th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+}
+
+.attendance-table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.status.present {
+  color: #16a34a; /* green */
+}
+
+.status.absent {
+  color: #dc2626; /* red */
+}
+
+.results-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f2937;
+}
+
+.results-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #1f2937;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.results-table th,
+.results-table td {
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  text-align: left;
+}
+
+.results-table th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+}
+
+.results-table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.percentage-pass {
+  font-weight: bold;
+  color: #16a34a; /* green */
+}
+
+.percentage-fail {
+  font-weight: bold;
+  color: #dc2626; /* red */
+}
+
+.loading-text {
+  text-align: center;
+  font-size: 16px;
+  color: #6b7280;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .results-table th,
+  .results-table td {
+    font-size: 14px;
+    padding: 6px;
+  }
+  .results-title {
+    font-size: 22px;
+  }
+  .results-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+.assignments-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f2937;
+}
+
+.assignments-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #1f2937;
+}
+
+.assignments-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.assignments-table th,
+.assignments-table td {
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  text-align: left;
+}
+
+.assignments-table th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+}
+
+.assignments-table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.loading-text {
+  text-align: center;
+  font-size: 16px;
+  color: #6b7280;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .assignments-table th,
+  .assignments-table td {
+    font-size: 14px;
+    padding: 6px;
+  }
+  .assignments-title {
+    font-size: 22px;
+  }
+  .assignments-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+.fees-summary {
+  display: flex;
+  gap: 40px;
+  margin: 20px 0;
+}
+
+.fees-table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+.fees-table th,
+.fees-table td {
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+}
+
+.status.paid {
+  color: green;
+  font-weight: bold;
+}
+
+.status.pending {
+  color: orange;
+  font-weight: bold;
+}
+
+.status.partial {
+  color: #dc2626;
+  font-weight: bold;
+}
+.fees-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f2937;
+}
+
+.fees-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #1f2937;
+}
+
+.fees-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.fees-table th,
+.fees-table td {
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  text-align: left;
+}
+
+.fees-table th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+  width: 30%;
+}
+
+.fees-table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.loading-text {
+  text-align: center;
+  font-size: 16px;
+  color: #6b7280;
+}
+
+/* Status badges */
+.status {
+  font-weight: bold;
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.status.paid {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.status.partial {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status.unpaid {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .fees-table th,
+  .fees-table td {
+    font-size: 14px;
+    padding: 6px;
+  }
+  .fees-title {
+    font-size: 22px;
+  }
+  .fees-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
